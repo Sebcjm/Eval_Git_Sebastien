@@ -11,5 +11,9 @@ const books = [
     "title": "C'est n'importe quoi, les copais d'abord",
     "author" : "alex"
   }
+  {
+    "title" : "bonjour",
+    "author" : "salut"
+  }
 ];
 
