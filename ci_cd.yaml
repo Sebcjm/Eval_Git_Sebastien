@@ -1,0 +1,7 @@
+user:
+  stage : build,
+    - echo "$GITLAB_USER_LOGIN"
+
+branch: 
+  stage: build, 
+    - echo "$CI_COMMIT_BRANCH"
