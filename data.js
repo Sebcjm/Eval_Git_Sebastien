@@ -9,6 +9,6 @@ const books = [
   },
   {
     "title": "C'est n'importe quoi, les copais d'abord",
-    "author": "Sebastien Guely"
+    "author": "un abruti"
   }
 ];
