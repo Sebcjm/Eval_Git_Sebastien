@@ -8,7 +8,7 @@ const books = [
     "author": "George Orwell"
   },
   {
-    "title": "Les Misérables",
+    "title": "Les Copains d'abord",
     "author": "Victor Hugo"
   }
 ];
